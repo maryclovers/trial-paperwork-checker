@@ -1,0 +1,147 @@
+[
+ {
+  "folder": "site_02",
+  "document": "Unblinding Procedure",
+  "kind": "missing"
+ },
+ {
+  "folder": "site_02",
+  "document": "Protocol",
+  "kind": "not signed"
+ },
+ {
+  "folder": "site_02",
+  "document": "Participant Information Sheet",
+  "kind": "wrong version"
+ },
+ {
+  "folder": "site_03",
+  "document": "GCP Certificate, Ngozi Eze",
+  "kind": "missing"
+ },
+ {
+  "folder": "site_03",
+  "document": "Insurance Certificate",
+  "kind": "out of date"
+ },
+ {
+  "folder": "site_03",
+  "document": "Delegation Log",
+  "kind": "not signed"
+ },
+ {
+  "folder": "site_04",
+  "document": "GCP Certificate, Dr Piotr Zielak",
+  "kind": "out of date"
+ },
+ {
+  "folder": "site_04",
+  "document": "Informed Consent Form",
+  "kind": "wrong version"
+ },
+ {
+  "folder": "site_04",
+  "document": "MHRA Authorisation",
+  "kind": "missing"
+ },
+ {
+  "folder": "site_05",
+  "document": "Pharmacy Manual",
+  "kind": "another trial's document"
+ },
+ {
+  "folder": "site_05",
+  "document": "Curriculum Vitae, Callum Orr",
+  "kind": "not signed"
+ },
+ {
+  "folder": "site_05",
+  "document": "Investigator's Brochure",
+  "kind": "out of date"
+ },
+ {
+  "folder": "site_06",
+  "document": "Site Agreement",
+  "kind": "missing"
+ },
+ {
+  "folder": "site_06",
+  "document": "Protocol",
+  "kind": "wrong version"
+ },
+ {
+  "folder": "site_06",
+  "document": "Curriculum Vitae, Dr Yusuf Demir",
+  "kind": "out of date"
+ },
+ {
+  "folder": "site_07",
+  "document": "Site Agreement",
+  "kind": "signed before it was written"
+ },
+ {
+  "folder": "site_07",
+  "document": "Curriculum Vitae, Obi Nwosu",
+  "kind": "missing"
+ },
+ {
+  "folder": "site_07",
+  "document": "Ethics Approval Letter",
+  "kind": "not signed"
+ },
+ {
+  "folder": "site_08",
+  "document": "Insurance Certificate",
+  "kind": "out of date"
+ },
+ {
+  "folder": "site_08",
+  "document": "Pharmacy Manual",
+  "kind": "missing"
+ },
+ {
+  "folder": "site_08",
+  "document": "Investigator's Brochure",
+  "kind": "wrong version"
+ },
+ {
+  "folder": "site_09",
+  "document": "Insurance Certificate",
+  "kind": "another trial's document"
+ },
+ {
+  "folder": "site_09",
+  "document": "Participant Information Sheet",
+  "kind": "missing"
+ },
+ {
+  "folder": "site_09",
+  "document": "MHRA Authorisation",
+  "kind": "not signed"
+ },
+ {
+  "folder": "site_10",
+  "document": "Protocol",
+  "kind": "signed before it was written"
+ },
+ {
+  "folder": "site_10",
+  "document": "Delegation Log",
+  "kind": "missing"
+ },
+ {
+  "folder": "site_04",
+  "document": "Site Agreement",
+  "kind": "placeholder instead of a signature"
+ },
+ {
+  "folder": "site_06",
+  "document": "Delegation Log",
+  "kind": "signed by the wrong person"
+ },
+ {
+  "folder": "site_08",
+  "document": "Participant Information Sheet",
+  "kind": "says a different dose from the protocol"
+ }
+]
