@@ -35,4 +35,4 @@ python -m pytest
 
 `make_folders.py` makes the folders again from nothing.
 
-Built by Clovers Akitoye with AI-assisted development. The checklist follows the [ICH E6(R3) guideline](https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf), Appendix C.
+Built by Clovers Akitoye. The checklist follows the [ICH E6(R3) guideline](https://database.ich.org/sites/default/files/ICH%20E6%28R3%29_Step4_FinalConsolidatedGuideline_2026_0616_.pdf), Appendix C.
