@@ -1,4 +1,4 @@
-# Trial paperwork checker
+# Trial Paperwork Checker
 
 A hospital cannot start a clinical trial until its paperwork is complete, and there is a lot of it. The signed protocol, the right version of the consent form, a CV and a training certificate for every single person who will touch the trial. Somebody goes through that folder by hand and it only takes one certificate that ran out last month to hold the whole thing up. So I built a checker that goes through the folder first and gives that person a list.
 
